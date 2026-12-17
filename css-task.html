@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задание 3 — Использование CSS</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .intro { background: #d7ffff; color: #087c80; font-weight: bold; text-align: center; }
+    .highlight { background: #fff56b; }
+    .subheading { color: #8b258b; text-align: center; font-family: Georgia, serif; }
+    #rules { background: #f3f3f3; border-left: 5px solid #777; padding: 12px; }
+    .math-table { width: 100%; border-collapse: collapse; text-align: center; }
+    .math-table th, .math-table td { border: 2px solid #777; padding: 5px; }
+    .math-table th:nth-child(1) { background: #eee; }
+    .math-table th:nth-child(2) { background: #111; color: white; }
+    .math-table th:nth-child(3) { background: #15ddeb; }
+    .math-table th:nth-child(4) { background: #e98bc2; }
+    .math-table th:nth-child(5) { background: #e9e51b; }
+  </style>
+</head>
+<body>
+  <nav class="navigation">
+    <a href="website.html">Главная</a><a href="tables.html">Таблицы</a>
+    <a href="forms.html">Формы</a><a href="css-task.html">Задание CSS</a>
+  </nav>
+  <main class="container css-page">
+    <h1 class="blue-title">Таблицы в HTML</h1>
+
+    <p class="intro">Одним из наиболее мощных и широко применяемых в HTML средств
+      являются <em>таблицы</em>.</p>
+
+    <p class="highlight" style="text-align:right; color:#514500;">
+      Понятие табличного представления данных не нуждается в дополнительном пояснении.
+      В HTML таблицы используются не только традиционно, как метод представления данных,
+      но и как средство форматирования Web-страниц.
+    </p>
+
+    <h2 class="subheading">Создание простейших HTML-таблиц</h2>
+
+    <p><strong><em style="background:#ef4bd5;">Описание</em></strong> таблицы должно
+      располагаться внутри раздела документа <code>&lt;BODY&gt;</code>.</p>
+
+    <p>Каждая <a href="tables.html">таблица</a> должна начинаться тегом
+      <code>&lt;TABLE&gt;</code> и завершаться тегом <code>&lt;/TABLE&gt;</code>.</p>
+
+    <div id="rules">
+      <p>Каждая строка начинается тегом <code>&lt;TR&gt;</code> (Table Row) и завершается
+        тегом <code>&lt;/TR&gt;</code>. <span style="color:#c33;font-weight:bold;">Отдельная</span>
+        ячейка в строке обрамляется парой тегов <code>&lt;TD&gt;</code> и
+        <code>&lt;/TD&gt;</code> (Table Data) или <code>&lt;TH&gt;</code> и
+        <code>&lt;/TH&gt;</code> (Table Header).</p>
+    </div>
+
+    <p class="table-caption">Таблица 1</p>
+    <h3 class="subheading">Математические выражения</h3>
+    <table class="math-table">
+      <tr><th>Поле 1</th><th>Поле 2</th><th>Поле 3</th><th>Поле 4</th><th>Поле 5</th></tr>
+      <tr><td>(a+b)²</td><td>a²-b²</td><td>(a-b)²</td><td>A₁+A₂+…+Aₙ</td><td>y=x²</td></tr>
+    </table>
+  </main>
+
+</body>
+</html>

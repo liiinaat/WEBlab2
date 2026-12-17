@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задание 2.3 — Формы</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .form-demo { max-width: 720px; margin: 25px auto 55px; }
+    .form-demo label { display: inline-block; margin: 5px 0; }
+    .form-demo input[type="text"], .form-demo input[type="password"],
+    .form-demo input[type="email"], .form-demo input[type="url"],
+    .form-demo input[type="number"] { width: 280px; max-width: 95%; }
+    .form-demo textarea { width: 95%; max-width: 600px; height: 110px; }
+    .form-demo .wide { width: 95% !important; }
+    .form-demo fieldset { border: 1px solid #aaa; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <nav class="navigation">
+    <a href="website.html">Главная</a><a href="tables.html">Таблицы</a>
+    <a href="forms.html">Формы</a><a href="css-task.html">Задание CSS</a>
+  </nav>
+  <main class="container">
+    <section class="form-demo">
+      <h2>Форма А. ЗАО «Птицефабрика №1»</h2>
+      <form action="#" method="post">
+        <p><label for="surname">Фамилия</label><br><input id="surname" name="surname" type="text"></p>
+        <p><label for="initials">Инициалы</label><br><input id="initials" name="initials" type="text"></p>
+        <p><label for="pass">Пароль</label><br><input id="pass" name="password" type="password"></p>
+        <p><label for="recipient">Адрес получателя</label><br><input class="wide" id="recipient" name="recipient" type="text"></p>
+        <p><label for="quantity">Количество</label><br><input id="quantity" name="quantity" type="number" min="1"></p>
+        <p><label for="bird">Тип</label><br>
+          <select id="bird" name="bird"><option>Куриные</option><option>Утиные</option></select>
+          <select name="quality"><option>Отборные</option><option>Первый сорт</option><option>Второй сорт</option></select>
+        </p>
+        <fieldset><legend>Доставка</legend>
+          <label><input type="radio" name="delivery" value="mail"> Почтой</label>
+          <label><input type="radio" name="delivery" value="electronic"> Электронно</label>
+          <label><input type="radio" name="delivery" value="courier"> Курьером</label>
+        </fieldset>
+        <p><label><input type="checkbox" name="invoice"> Требуется накладная</label></p>
+        <p><label for="extra">Дополнительная информация</label><br><textarea id="extra" name="extra"></textarea></p>
+        <button type="reset">Очистить</button> <button type="submit">Отправить</button>
+      </form>
+    </section>
+
+    <section class="form-demo">
+      <h2>Форма Б. Пример формы регистрации сайта</h2>
+      <form action="#" method="post">
+        <p><label for="login">Логин:</label><br><input id="login" name="login" type="text"></p>
+        <p><label for="site-password">Пароль:</label><br><input id="site-password" name="password" type="password"></p>
+        <p><label for="site-url">URL-адрес сайта:</label><br><input id="site-url" name="url" type="url" placeholder="http://"></p>
+        <p><label for="site-name">Название сайта:</label><br><input id="site-name" name="site-name" type="text"></p>
+        <p><label for="description">Описание сайта:</label><br><textarea id="description" name="description"></textarea></p>
+        <p><label for="theme">Тема сайта:</label><br>
+          <select id="theme" name="theme">
+            <option value="">Тема не выбрана</option><option>Образование</option>
+            <option>Технологии</option><option>Развлечения</option><option>Личное</option>
+          </select>
+        </p>
+        <p><label for="banner">Баннер 88×31:</label><br><input id="banner" name="banner" type="file" accept="image/*"></p>
+        <button type="reset">Очистить</button> <button type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

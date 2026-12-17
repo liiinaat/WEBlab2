@@ -1,0 +1,50 @@
+/* Внешняя таблица стилей — применяется ко всем страницам проекта */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
+.site-header {
+  padding: 24px 16px;
+  text-align: center;
+  color: white;
+  background: #244b70;
+}
+.site-header h1 { margin: 0 0 6px; }
+.site-header p { margin: 0; }
+.navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 13px;
+  background: #dce8f1;
+}
+.navigation a { color: #173c5c; font-weight: bold; text-decoration: none; }
+.navigation a:hover { text-decoration: underline; }
+.container {
+  width: min(950px, 92%);
+  margin: 26px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px #00000012;
+}
+.container h2 { color: #244b70; }
+.profile { display: flex; align-items: flex-start; gap: 24px; }
+.student-photo {
+  width: 180px; min-height: 180px; object-fit: cover;
+  border: 2px solid #b8c8d6; border-radius: 8px;
+}
+.note { margin-top: 24px; padding: 12px 18px; background: #eef6fb; border-left: 4px solid #4384b5; }
+.site-footer { padding: 16px; text-align: center; color: #fff; background: #244b70; }
+.css-page { font-family: "Times New Roman", serif; }
+.blue-title { color: #1929a5; text-align: center; letter-spacing: 5px; }
+.table-caption { text-align: right; font-weight: bold; }
+@media (max-width: 600px) {
+  .profile { flex-direction: column; }
+  .container { padding: 16px; }
+}
